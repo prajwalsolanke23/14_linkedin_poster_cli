@@ -1,0 +1,42 @@
+[
+  {
+    "type": "post",
+    "text": "Hello world! This is an automated standard post from my local script.",
+    "mediaPath": "",
+    "schedule": null
+  },
+  {
+    "type": "post",
+    "text": "Check out this awesome view!",
+    "mediaPath": "/path/to/your/image.jpg",
+    "schedule": {
+      "date": "10/25/2026",
+      "time": "09:30 AM"
+    }
+  },
+  {
+    "type": "poll",
+    "question": "Which programming language do you prefer for automation?",
+    "options": [
+      "JavaScript / Node.js",
+      "Python",
+      "Java",
+      "Go"
+    ],
+    "duration": "1 week",
+    "schedule": null
+  },
+  {
+    "type": "poll",
+    "question": "Will AI write 90% of code by 2027?",
+    "options": [
+      "Yes, definitely",
+      "No, unlikely"
+    ],
+    "duration": "3 days",
+    "schedule": {
+      "date": "10/26/2026",
+      "time": "02:00 PM"
+    }
+  }
+]

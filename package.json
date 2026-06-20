@@ -1,0 +1,17 @@
+{
+  "name": "linkedin_poster_cli",
+  "version": "1.0.0",
+  "description": "Local LinkedIn posting and scheduling script",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "playwright": "^1.44.0"
+  },
+  "devDependencies": {
+    "@playwright/cli": "^0.1.14",
+    "@playwright/mcp": "^0.0.76",
+    "@playwright/test": "^1.61.0"
+  }
+}
